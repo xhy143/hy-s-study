@@ -7,7 +7,8 @@ int l2[100003];
 vector<int>edg[100003];
 void init(int x,int f,int mxn){
 	if(x>mxn)mxn=x;
-	mx[x]=mxn;  dep[x]=dep[f]+1;
+	mx[x]=mxn;
+	dep[x]=dep[f]+1;
 	if(x!=0){
 		fa[x][0]=f;
 		for(int i=1;i<=l2[dep[x]];i++)

@@ -45,7 +45,7 @@ signed main(){
 12. `pair` 成员用 `fi`/`se` 宏；无穷大用 `0x3f3f3f3f` / `0x3f3f3f3f3f3f3f3f` + `min`，二维数组初始化 `memset(mp,0x3f,sizeof mp);`（即 INF，不是 0；手动 `mp[i][i]=0`）。
 13. 取模写法：`(ans+=(res*num[i]%mod))%=mod;`，长乘积前加 `1LL*`；排序用 `sort(a+1,a+n+1,greater<int>())`。
 14. 允许的非模板变体（见 `2026/11/21/9.cpp` 等）：`typedef long long ll;` + `int main()`，缩进用 Tab，运算符前后留空（`i ++`、`ios :: sync_with_stdio`）。除非题目强制，优先用第 2 条的 `#define int long long` 版。
-15. 任何除函数以外大括号内容大于等于三条语句请加入大括号并换行，否则压入1行，除非违反语言规范。
+15. 任何除函数以外大括号内容大于等于2条语句请加入大括号并换行，否则压入1行，除非违反语言规范。
 
 ## 组合数学（数论）套路
 
