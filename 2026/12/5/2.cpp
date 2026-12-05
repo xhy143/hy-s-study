@@ -23,7 +23,7 @@ void djstl(vector<pair<int,int>>*e,int *dis,int *bel){
         vis[x]=1;
         for(pair<int,int>p:e[x]){
             int y=p.fi,ww=p.se;
-            if(dis[y]>dis[x]+ww){
+        if(dis[y]>dis[x]+ww){
                 dis[y]=dis[x]+ww;
                 bel[y]=bel[x];
                 pq.push(make_pair(dis[y],y));
